@@ -79,3 +79,9 @@ After running these commands:
 1.  Restart Obsidian (or reload).
 2.  Go to **Settings** > **Appearance**.
 3.  Select **Catthode** from the **Themes** dropdown.
+
+## Local plugin snapshot
+
+[`installed-plugins.json`](installed-plugins.json) records the community-plugin manifests, enabled state, core-plugin flags, and installed themes from the current desktop vault as captured on 2026-09-14. Vault paths and note contents are intentionally omitted.
+
+The Catthode nix-darwin setup links this theme into every vault listed in Obsidian's desktop registry and selects it in `appearance.json` during activation.

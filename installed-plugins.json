@@ -1,0 +1,86 @@
+{
+  "capturedAt": "2026-09-14",
+  "scope": "current desktop Obsidian vault",
+  "appVersion": "1.13.7",
+  "pathIncluded": false,
+  "communityPlugins": [
+    {
+      "id": "file-explorer-plus",
+      "name": "File Explorer++",
+      "version": "1.3.1",
+      "enabled": true
+    },
+    {
+      "id": "folder-notes",
+      "name": "Folder notes",
+      "version": "1.8.17",
+      "enabled": true
+    },
+    {
+      "id": "obsidian-importer",
+      "name": "Importer",
+      "version": "1.8.2",
+      "enabled": false
+    },
+    {
+      "id": "omnisearch",
+      "name": "Omnisearch",
+      "version": "1.27.3",
+      "enabled": true
+    },
+    {
+      "id": "oz-clear-unused-images",
+      "name": "Clear Unused Images",
+      "version": "1.1.1",
+      "enabled": true
+    },
+    {
+      "id": "table-editor-obsidian",
+      "name": "Advanced Tables",
+      "version": "0.22.1",
+      "enabled": true
+    }
+  ],
+  "corePlugins": {
+    "audio-recorder": false,
+    "backlink": true,
+    "bases": true,
+    "bookmarks": true,
+    "canvas": true,
+    "command-palette": true,
+    "daily-notes": true,
+    "editor-status": true,
+    "file-explorer": true,
+    "file-recovery": true,
+    "footnotes": false,
+    "global-search": true,
+    "graph": true,
+    "markdown-importer": true,
+    "note-composer": true,
+    "outline": true,
+    "outgoing-link": true,
+    "page-preview": true,
+    "properties": false,
+    "publish": false,
+    "random-note": false,
+    "slash-command": true,
+    "slides": true,
+    "switcher": true,
+    "sync": false,
+    "tag-pane": true,
+    "templates": true,
+    "webviewer": false,
+    "word-count": true,
+    "workspaces": false,
+    "zk-prefixer": false
+  },
+  "themes": [
+    { "name": "Catthode", "version": "1.0.0", "active": true },
+    { "name": "Vanilla AMOLED", "version": "1.0.0", "active": false }
+  ],
+  "notes": [
+    "Community plugin versions come from each plugin manifest.json.",
+    "Core plugin flags and enabled community plugins come from the vault's .obsidian metadata.",
+    "Vault paths and note contents are intentionally omitted."
+  ]
+}
