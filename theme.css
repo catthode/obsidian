@@ -47,8 +47,25 @@
     --text-faint: var(--ignored);
     --text-accent: var(--amber);
     --text-accent-hover: var(--gold);
+    --text-on-accent: var(--base);
     --text-selection: var(--selection);
     --text-highlight-bg: var(--selection);
+
+    /* Obsidian's semantic color aliases */
+    --color-red: var(--red);
+    --color-orange: var(--clay);
+    --color-yellow: var(--gold);
+    --color-green: var(--green);
+    --color-cyan: var(--cyan);
+    --color-blue: var(--blue);
+    --color-purple: var(--purple);
+    --color-red-rgb: 255, 107, 107;
+    --color-orange-rgb: 240, 141, 73;
+    --color-yellow-rgb: 255, 184, 108;
+    --color-green-rgb: 185, 214, 101;
+    --color-cyan-rgb: 174, 230, 214;
+    --color-blue-rgb: 156, 217, 230;
+    --color-purple-rgb: 235, 164, 190;
 
     /* Headers */
     --h1-color: var(--wheat);
@@ -101,4 +118,278 @@
     --titlebar-background-focused: var(--sidebar);
     --status-bar-background: var(--sidebar);
     --status-bar-border: var(--border);
+
+    /* Core modifier states */
+    --background-primary-rgb: 0, 0, 0;
+    --background-modifier-hover: var(--selection);
+    --background-modifier-active-hover: #3a2a1c;
+    --background-modifier-border-hover: var(--gold);
+    --background-modifier-success: var(--green);
+    --background-modifier-success-rgb: 185, 214, 101;
+    --background-modifier-error: var(--red);
+    --background-modifier-error-rgb: 255, 107, 107;
+    --background-modifier-message: var(--sidebar);
+    --background-modifier-cover: rgba(0, 0, 0, 0.82);
+    --background-modifier-box-shadow: 0 8px 24px rgba(0, 0, 0, 0.55);
+
+    /* Markdown blocks and callouts */
+    --blockquote-border-thickness: 2px;
+    --blockquote-border-color: var(--amber);
+    --blockquote-color: var(--text-normal);
+    --blockquote-background-color: transparent;
+    --callout-border-width: 1px;
+    --callout-border-opacity: 0.65;
+    --callout-radius: 6px;
+    --callout-padding: 12px 14px;
+    --callout-title-padding: 0;
+    --callout-content-padding: 8px 0 0;
+    --callout-default: var(--amber);
+    --callout-info: var(--blue);
+    --callout-todo: var(--gold);
+    --callout-tip: var(--cyan);
+    --callout-success: var(--green);
+    --callout-question: var(--purple);
+    --callout-warning: var(--gold);
+    --callout-error: var(--red);
+    --callout-bug: var(--red);
+    --callout-example: var(--clay);
+    --callout-quote: var(--comment);
+
+    /* Canvas and graph */
+    --canvas-background: var(--base);
+    --canvas-dot-pattern: var(--selection);
+    --canvas-card-label-color: var(--comment);
+    --canvas-color-1: var(--red);
+    --canvas-color-2: var(--clay);
+    --canvas-color-3: var(--gold);
+    --canvas-color-4: var(--green);
+    --canvas-color-5: var(--cyan);
+    --canvas-color-6: var(--purple);
+    --graph-text: var(--text-normal);
+    --graph-line: var(--border);
+    --graph-node: var(--text-muted);
+    --graph-node-unresolved: var(--text-faint);
+    --graph-node-focused: var(--text-accent);
+    --graph-node-tag: var(--green);
+    --graph-node-attachment: var(--gold);
+
+    /* Checkboxes, toggles, and input controls */
+    --checkbox-radius: 4px;
+    --checkbox-marker-color: var(--base);
+    --checkbox-color: var(--amber);
+    --checkbox-color-hover: var(--gold);
+    --checkbox-border-color: var(--border);
+    --checkbox-border-color-hover: var(--gold);
+    --checklist-done-color: var(--tan);
+    --checklist-done-decoration: line-through;
+    --input-shadow: inset 0 0 0 1px var(--border);
+    --input-shadow-hover: inset 0 0 0 1px var(--gold);
+    --input-shadow-focus: 0 0 0 2px rgba(255, 158, 59, 0.35);
+    --toggle-thumb-color: var(--wheat);
+    --toggle-thumb-color-checked: var(--base);
+    --toggle-track-color: var(--border);
+    --toggle-track-color-checked: var(--amber);
+
+    /* Menus, popovers, dialogs, and embeds */
+    --menu-background: var(--sidebar);
+    --menu-border-color: var(--border);
+    --menu-item-background-hover: var(--selection);
+    --menu-item-color-hover: var(--wheat);
+    --modal-background: var(--sidebar);
+    --modal-border-color: var(--border);
+    --popover-background: var(--sidebar);
+    --popover-border-color: var(--border);
+    --embed-background: var(--sidebar);
+    --embed-border-left: 2px solid var(--amber);
+    --embed-border-right: none;
+    --embed-border-top: none;
+    --embed-border-bottom: none;
+    --embed-padding: 0 0 0 16px;
+    --embed-block-shadow-hover: 0 0 0 1px var(--border);
+
+    /* Tags, dividers, and icons */
+    --tag-background: rgba(255, 158, 59, 0.12);
+    --tag-background-hover: rgba(255, 184, 108, 0.22);
+    --tag-border-color: rgba(255, 158, 59, 0.35);
+    --tag-border-color-hover: var(--gold);
+    --divider-color: var(--border);
+    --divider-color-hover: var(--amber);
+    --divider-width: 1px;
+    --divider-width-hover: 2px;
+    --collapse-icon-color: var(--ignored);
+    --collapse-icon-color-collapsed: var(--comment);
+    --icon-color: var(--variable);
+    --icon-color-hover: var(--wheat);
+    --icon-color-active: var(--amber);
+    --icon-color-focused: var(--gold);
+    --icon-color-disabled: var(--ignored);
+}
+
+/* Component coverage for surfaces that do not consume every core variable. */
+.callout {
+    border: 1px solid rgba(255, 158, 59, 0.55);
+    border-left: 3px solid var(--amber);
+    background-color: rgba(255, 158, 59, 0.08);
+}
+
+.callout-title {
+    color: var(--wheat);
+}
+
+.callout[data-callout="info"],
+.callout[data-callout="tip"],
+.callout[data-callout="question"] {
+    border-left-color: var(--cyan);
+    background-color: rgba(174, 230, 214, 0.08);
+}
+
+.callout[data-callout="success"],
+.callout[data-callout="done"],
+.callout[data-callout="check"] {
+    border-left-color: var(--green);
+    background-color: rgba(185, 214, 101, 0.08);
+}
+
+.callout[data-callout="warning"],
+.callout[data-callout="caution"],
+.callout[data-callout="attention"] {
+    border-left-color: var(--gold);
+    background-color: rgba(255, 184, 108, 0.08);
+}
+
+.callout[data-callout="error"],
+.callout[data-callout="danger"],
+.callout[data-callout="bug"] {
+    border-left-color: var(--red);
+    background-color: rgba(255, 107, 107, 0.08);
+}
+
+.prompt,
+.modal-container,
+.menu,
+.popover {
+    background-color: var(--sidebar);
+    border: 1px solid var(--border);
+    box-shadow: var(--background-modifier-box-shadow);
+}
+
+.prompt .prompt-input,
+.search-input-container input,
+.modal-container input,
+.modal-container textarea,
+.modal-container select {
+    color: var(--text-normal);
+    background-color: var(--base);
+    border-color: var(--border);
+}
+
+.suggestion-item.is-selected,
+.menu-item-selected {
+    color: var(--base);
+    background-color: var(--amber);
+}
+
+.suggestion-item.is-selected .suggestion-note,
+.suggestion-item.is-selected .suggestion-flair {
+    color: var(--base);
+}
+
+.clickable-icon:hover,
+.workspace-tab-header:hover,
+.nav-file-title:hover,
+.nav-folder-title:hover {
+    color: var(--wheat);
+    background-color: var(--selection);
+}
+
+.clickable-icon.is-active,
+.workspace-tab-header.is-active,
+.nav-file-title.is-active {
+    color: var(--amber);
+    background-color: rgba(255, 158, 59, 0.12);
+    box-shadow: inset 0 0 0 1px var(--border);
+}
+
+textarea:focus,
+input[type="text"]:focus,
+input[type="search"]:focus,
+input[type="email"]:focus,
+input[type="password"]:focus,
+input[type="number"]:focus,
+select:focus,
+.dropdown:focus {
+    border-color: var(--amber);
+    box-shadow: 0 0 0 2px rgba(255, 158, 59, 0.32);
+}
+
+.checkbox-container {
+    border-color: var(--border);
+    box-shadow: inset 0 0 2px var(--base);
+}
+
+.checkbox-container.is-enabled {
+    background-color: var(--amber);
+    border-color: var(--gold);
+}
+
+.checkbox-container.is-enabled::after {
+    background-color: var(--base);
+}
+
+.tag,
+.cm-hashtag {
+    color: var(--gold);
+    background-color: rgba(255, 158, 59, 0.12);
+    border-color: rgba(255, 158, 59, 0.35);
+}
+
+.tag:hover,
+.cm-hashtag:hover {
+    color: var(--wheat);
+    background-color: rgba(255, 184, 108, 0.22);
+    border-color: var(--gold);
+}
+
+.graph-controls,
+.canvas-controls,
+.canvas-node {
+    color: var(--text-normal);
+    background-color: var(--sidebar);
+    border-color: var(--border);
+}
+
+.graph-view.color-fill,
+.graph-view.color-fill-focused,
+.graph-view.color-fill-tag,
+.graph-view.color-fill-attachment {
+    fill: var(--amber);
+}
+
+.canvas-node.is-selected,
+.canvas-group.is-selected {
+    box-shadow: 0 0 0 2px var(--amber);
+}
+
+.search-result-file-title,
+.search-result-file-match {
+    color: var(--text-normal);
+}
+
+.search-result-file-title:hover,
+.search-result-file-match:hover {
+    color: var(--wheat);
+    background-color: var(--selection);
+}
+
+.status-bar,
+.notice {
+    color: var(--text-normal);
+    background-color: var(--sidebar);
+    border-color: var(--border);
+}
+
+.markdown-rendered button.copy-code-button:hover,
+.modal-close-button:hover {
+    color: var(--base);
+    background-color: var(--red);
 }
