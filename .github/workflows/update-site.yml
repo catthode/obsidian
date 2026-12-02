@@ -1,0 +1,34 @@
+name: Update cattho.de
+
+on:
+  push:
+    branches: [main]
+    paths: [.catthode.json]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  update-site:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v6
+        with:
+          node-version: '24.22.0'
+
+      # The site's own validator, so both repositories accept the same metadata.
+      - name: Validate .catthode.json
+        run: |
+          curl -fsSL https://raw.githubusercontent.com/catthode/catthode.github.io/main/scripts/build-ports.mjs \
+            -o "$RUNNER_TEMP/build-ports.mjs"
+          node "$RUNNER_TEMP/build-ports.mjs" --check .catthode.json
+
+      - name: Rebuild the site
+        env:
+          GH_TOKEN: ${{ secrets.SITE_BUILD_TOKEN }}
+        run: gh workflow run deploy-cloudflare.yml --repo catthode/catthode.github.io --ref main
